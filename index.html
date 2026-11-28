@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow">
+<title>エリオスR ランダムキャラクター</title>
+<meta name="description" content="アクセスするたびにランダムでエリオスRの公式キャラクタープロフィールへ移動します。非公式ファン企画です。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="エリオスR ランダムキャラクター">
+<meta property="og:description" content="URLを踏むと、ランダムでエリオスRの公式キャラクタープロフィールへ！">
+<meta name="twitter:card" content="summary">
+<script>
+(() => {
+  'use strict';
+  const characters = [
+    // SOUTH
+    'akira_otori', 'will_sprout', 'brad_beams', 'oscar_bale',
+    // NORTH
+    'ren_kisaragi', 'gast_adler', 'victor_valentine', 'marion_blythe',
+    // WEST
+    'leonard_wright_jr', 'faith_beams', 'keith_max', 'dino_albani',
+    // EAST
+    'gray_reverse', 'billy_wise', 'asch_albright', 'jay_kidman',
+    // 12th HEROES
+    'sage_skyfall', 'nico', 'jude_ares', 'bianchi_law',
+    // HELIOS STAFF
+    'jack_and_jacqueline', 'nova_summerfield', 'lily_mcqueen',
+    // ECLIPSE
+    'siams', 'shin', 'sirius'
+  ];
+  const selected = characters[Math.floor(Math.random() * characters.length)];
+  window.location.replace('https://helios-r.jp/characters/' + selected + '/');
+})();
+</script>
+<style>
+body{font-family:system-ui,sans-serif;background:#f5f6fa;color:#17204f;display:grid;place-items:center;min-height:90vh;text-align:center;padding:20px;box-sizing:border-box}a{color:inherit}p{line-height:1.7}small{color:#555}
+</style>
+</head>
+<body>
+<main><h1>HELIOS RISING HEROES</h1><p>ランダムで公式キャラクターページへ移動します。</p><p><a href="./">もう一度抽選する</a> ／ <a href="https://helios-r.jp/characters/">公式キャラクター一覧</a></p><noscript><p>ランダム抽選にはJavaScriptを有効にしてください。</p></noscript><small>非公式ファン企画・公式とは関係ありません。</small></main>
+</body>
+</html>
